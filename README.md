@@ -7,6 +7,8 @@ Freezes notes of the lab journal as HTML that opens in any browser, without Obsi
 - **One HTML file** (default): all notes, images, ChemDraw/PDF attachments, search and a note list inside one `.html` file.
 - **Folder**: `index.html`, one page per note, the original files in `vault/` (with the Markdown notes it opens in Obsidian as a vault) and `SHA256SUMS.txt`. For very large journals.
 
+![A reaction note frozen as HTML and opened in a browser: the folder tree, search and sort on the left, and the note with its fields, reaction scheme and reagent table on the right](docs/archive-note.png)
+
 ## Why not Webpage HTML Export
 
 That plugin builds the whole site in memory and can inline every image as base64, which makes a journal with many photos hang the computer. This plugin renders **one note at a time**, writes it, releases it and goes on. In one-file mode the image bytes are streamed from disk into the file in 192 KB chunks and never held in memory as a whole.
