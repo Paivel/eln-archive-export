@@ -1,0 +1,31 @@
+/* ELN Archive Export — the plugin's own windows in Obsidian (the archive pages bring their own styles) */
+
+/* hidden rendering area: notes are rendered here one at a time, 900 px wide, out of sight */
+.eln-archive-host {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 900px;
+  max-height: 100vh;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.eln-archive-info {
+  margin: 8px 0;
+}
+
+.eln-archive-progress {
+  width: 100%;
+}
+
+.eln-archive-wrap {
+  overflow-wrap: anywhere;
+}
+
+.eln-archive-backup-note {
+  margin: 12px 0;
+  padding: 10px 14px;
+}

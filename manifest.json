@@ -1,0 +1,9 @@
+{
+  "id": "eln-archive-export",
+  "name": "ELN Archive Export",
+  "version": "1.7.3",
+  "minAppVersion": "1.5.0",
+  "description": "Freeze notes as HTML that opens in any browser: one file or a folder, original-quality images, search, checksums.",
+  "author": "Pavel Sakharov",
+  "isDesktopOnly": true
+}
