@@ -9,6 +9,8 @@ Freezes notes of the lab journal as HTML that opens in any browser, without Obsi
 
 ![A reaction note frozen as HTML and opened in a browser: the folder tree, search and sort on the left, and the note with its fields, reaction scheme and reagent table on the right](docs/archive-note.png)
 
+![The backup reminder in Obsidian: "Time to back up the journal" with the date of the last backup, where the HTML copy is saved, the advice to copy it to an external drive, and the buttons Back up now, Tomorrow and Skip this time; behind it the plugin's settings](docs/reminder.png)
+
 ## Why not Webpage HTML Export
 
 That plugin builds the whole site in memory and can inline every image as base64, which makes a journal with many photos hang the computer. This plugin renders **one note at a time**, writes it, releases it and goes on. In one-file mode the image bytes are streamed from disk into the file in 192 KB chunks and never held in memory as a whole.
